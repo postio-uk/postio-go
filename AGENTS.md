@@ -41,7 +41,7 @@ postio-go/
 ├── client_test.go         offline tests (httptest.Server)
 ├── client_live_test.go    `//go:build live` — live tests against stage
 ├── README.md
-├── CLAUDE.md              this file
+├── AGENTS.md              this file
 ├── LICENSE                MIT
 ├── CHANGELOG.md
 └── .github/workflows/
